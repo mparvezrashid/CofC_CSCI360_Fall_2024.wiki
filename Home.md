@@ -1,3 +1,8 @@
 # Software Architecture, Security, and Testing - CSCI 360 - 01 - Fall 2023
 
 ## Teams
+
+### Team Stardew
+* Austin, Jalena
+* Levy, Claire
+* Niggebrugge, Audrey 

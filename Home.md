@@ -6,3 +6,9 @@
 * Austin, Jalena
 * Levy, Claire
 * Niggebrugge, Audrey 
+
+
+### Team Blue
+* Jennings, Matt
+* Smith, Isaac
+* Carrigg, Iris

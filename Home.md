@@ -16,3 +16,6 @@
 ### Team Hello World
 * Brigham, Kevin
 * McKittrick, Aidan
+
+### Team Solo
+* Aaron McClellan

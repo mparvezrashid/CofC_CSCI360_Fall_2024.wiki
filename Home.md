@@ -14,5 +14,5 @@
 * Smith, Isaac
 
 ### Team Hello World
-* Brigham_Kevin
-* McKittrick_Aidan
+* Brigham, Kevin
+* McKittrick, Aidan

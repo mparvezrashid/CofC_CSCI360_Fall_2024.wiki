@@ -12,3 +12,7 @@
 * Carrigg, Iris
 * Jennings, Matt
 * Smith, Isaac
+
+### Team Hello World
+* Brigham, Kevin
+* McKittrick, Aidan

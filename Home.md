@@ -9,6 +9,6 @@
 
 
 ### Team Blue
+* Carrigg, Iris
 * Jennings, Matt
 * Smith, Isaac
-* Carrigg, Iris

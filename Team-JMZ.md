@@ -4,4 +4,4 @@
 
 [Mike](https://github.com/mikeac1009)
 
-[JMZ_Deliverable2-1.pdf](https://github.com/user-attachments/files/16991905/JMZ_Deliverable2-1.pdf)
+[JMZ_Deliverable2.pdf](https://github.com/user-attachments/files/16991905/JMZ_Deliverable2-1.pdf)

@@ -19,3 +19,7 @@
 
 ### Team Solo
 * Aaron McClellan
+
+### Team International
+* Contreras-Ramirez, Manny
+* Flecking, Philip

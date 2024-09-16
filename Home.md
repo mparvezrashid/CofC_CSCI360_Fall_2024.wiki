@@ -23,3 +23,8 @@
 ### Team International
 * Contreras-Ramirez, Manny
 * Flecking, Philip
+
+### Team JMZ
+* Sosa, Joshua
+* Hudelson, Zachary
+* Cornejo, Mike
